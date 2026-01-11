@@ -1,7 +1,7 @@
 libdir=${CMAKE_INSTALL_PREFIX}/lib
 includedir=${CMAKE_INSTALL_PREFIX}/include
 
-Name: ${LIBRARY_NAME}.
+Name: rplidar.
 Description: SDK for slamtech RPLidar.
 Version: ${PROJECT_VERSION}
 Requires.private:
